@@ -1,0 +1,1 @@
+<h1>Books</h1><a href='/books/new'>Add</a><ul><% books.forEach(b=>{ %><li><%= b.title %> <a href='/books/edit/<%= b._id %>'>Edit</a> <a href='/books/delete/<%= b._id %>'>Delete</a></li><% }) %></ul>

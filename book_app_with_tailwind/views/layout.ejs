@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <title><%= title %></title>
+</head>
+<body class="bg-gray-100 text-gray-800">
+  <nav class="bg-white shadow-md p-4 flex justify-between">
+    <h1 class="text-xl font-bold">📚 Book App</h1>
+    <div>
+      <a href="/" class="mx-2 hover:text-blue-500">Home</a>
+      <a href="/books/create" class="mx-2 hover:text-blue-500">Add Book</a>
+      <a href="/login" class="mx-2 hover:text-blue-500">Login</a>
+    </div>
+  </nav>
+
+  <main class="p-6 max-w-4xl mx-auto">
+    <%- body %>
+  </main>
+</body>
+</html>
